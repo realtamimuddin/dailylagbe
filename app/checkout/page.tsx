@@ -1,0 +1,2 @@
+import CheckoutForm from "@/components/CheckoutForm";
+export default function CheckoutPage() { return <div className="container-wide py-12"><p className="text-sm font-black uppercase tracking-widest text-brand">Almost there</p><h1 className="mt-2 text-4xl font-black text-[#123d2d]">Checkout</h1><p className="mt-3 mb-8 text-slate-600">Tell us where to deliver your DailyLagbe.</p><CheckoutForm /></div>; }
