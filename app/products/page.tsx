@@ -1,0 +1,3 @@
+import Catalog from "@/components/Catalog";
+import { products } from "@/lib/data";
+export default async function ProductsPage({ searchParams }: { searchParams: Promise<{category?: string}> }) { const params = await searchParams; return <div className="container-wide py-12"><div className="mb-10"><p className="text-sm font-black uppercase tracking-widest text-brand">The DailyLagbe shop</p><h1 className="mt-2 text-4xl font-black text-[#123d2d] sm:text-5xl">Fresh picks, everyday</h1><p className="mt-3 max-w-xl text-slate-600">Quality groceries at honest prices, picked for homes across Dhaka.</p></div><Catalog products={products} initialCategory={params.category} /></div>; }
